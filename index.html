@@ -1,212 +1,77 @@
 <!DOCTYPE html>
-<html lang="zh">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>To My Love</title>
-    <style>
-        body {
-            font-family: 'Georgia', serif;
-            margin: 0;
-            padding: 0;
-            background: #ffe6f7;
-            color: #5a1d7f;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            height: 100vh;
-            text-align: center;
-            animation: bodyAnimation 3s ease-out infinite;
-            position: relative;
-            overflow: hidden;
-        }
-
-        h1 {
-            font-size: 3em;
-            margin: 0.5em 0;
-            color: #ff3366;
-            text-shadow: 2px 2px 5px rgba(255, 51, 102, 0.6);
-            animation: fadeIn 2s ease-out, floatEffect 5s ease-in-out infinite, slideIn 2s ease-out;
-        }
-
-        p {
-            font-size: 1.5em;
-            line-height: 1.6;
-            color: #5a1d7f;
-            max-width: 600px;
-            margin: 20px auto;
-            padding: 0 20px;
-            animation: fadeIn 3s ease-out, bounceEffect 2s ease-out infinite, slideIn 3s ease-out;
-        }
-
-        .heart {
-            font-size: 3em;
-            color: #ff3366;
-            animation: heartbeat 1.5s infinite, fadeInHeart 3s ease-out, floatHeart 4s ease-in-out infinite;
-        }
-
-        @keyframes bodyAnimation {
-            0%, 100% {
-                background: #ffe6f7;
-            }
-            50% {
-                background: #ffccff;
-            }
-        }
-
-        @keyframes fadeIn {
-            0% {
-                opacity: 0;
-            }
-            100% {
-                opacity: 1;
-            }
-        }
-
-        @keyframes floatEffect {
-            0% {
-                transform: translateY(0);
-            }
-            50% {
-                transform: translateY(-20px);
-            }
-            100% {
-                transform: translateY(0);
-            }
-        }
-
-        @keyframes bounceEffect {
-            0% {
-                transform: translateY(0);
-            }
-            50% {
-                transform: translateY(-10px);
-            }
-            100% {
-                transform: translateY(0);
-            }
-        }
-
-        @keyframes heartbeat {
-            0% {
-                transform: scale(1);
-            }
-            50% {
-                transform: scale(1.2);
-            }
-            100% {
-                transform: scale(1);
-            }
-        }
-
-        @keyframes fadeInHeart {
-            0% {
-                opacity: 0;
-            }
-            100% {
-                opacity: 1;
-            }
-        }
-
-        @keyframes floatHeart {
-            0% {
-                transform: translateY(0);
-            }
-            50% {
-                transform: translateY(-30px);
-            }
-            100% {
-                transform: translateY(0);
-            }
-        }
-
-        @keyframes slideIn {
-            0% {
-                transform: translateX(-100%);
-                opacity: 0;
-            }
-            100% {
-                transform: translateX(0);
-                opacity: 1;
-            }
-        }
-
-        .cta {
-            display: inline-block;
-            margin-top: 20px;
-            padding: 10px 20px;
-            background: #ff3366;
-            color: white;
-            font-size: 1.2em;
-            border-radius: 25px;
-            text-decoration: none;
-            box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2);
-            transition: background 0.3s;
-            animation: glowEffect 1.5s ease-in-out infinite;
-        }
-
-        .cta:hover {
-            background: #e60047;
-        }
-
-        @keyframes glowEffect {
-            0% {
-                box-shadow: 0 0 5px #ff3366, 0 0 10px #ff3366;
-            }
-            50% {
-                box-shadow: 0 0 20px #ff3366, 0 0 30px #ff3366;
-            }
-            100% {
-                box-shadow: 0 0 5px #ff3366, 0 0 10px #ff3366;
-            }
-        }
-
-        .confetti {
-            position: absolute;
-            top: 0;
-            left: 50%;
-            width: 5px;
-            height: 5px;
-            background-color: #ff3366;
-            opacity: 0;
-            animation: confettiFall 4s linear infinite;
-        }
-
-        @keyframes confettiFall {
-            0% {
-                opacity: 1;
-                transform: translateY(-50px) rotate(45deg);
-            }
-            100% {
-                opacity: 0;
-                transform: translateY(100vh) rotate(45deg);
-            }
-        }
-
-    </style>
+    <title>Marathon Training Basics - Your Complete Guide</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 <body>
-    <div>
-        <h1>亲爱的我的爱人，小高</h1>
-        <p>
-            从第一次见到你，我就知道你是我此生的唯一。你的微笑温暖了我的世界，你的眼神让我找到了归属。每一天和你在一起，都让我感受到前所未有的幸福。无论遇到什么困难，只要想到你，我就能拥有勇气去克服。
-        </p>
-        <p>
-            我的心里，每时每刻都充满了对你的爱。你是我生命中的光，是我永远不愿离开的依靠。我要和你一起度过每一个日出日落，分享所有的快乐和悲伤。我的爱人，我会一直爱你，直到永远。
-        </p>
-        <p class="heart">❤️</p>
-        <a href="https://www.example.com" class="cta">亲爱的，永远爱你</a>
-    </div>
+    <!-- Side Navigation -->
+    <nav class="sidenav">
+        <div class="nav-header">
+            <i class="fas fa-running"></i>
+            <h2>Marathon Guide</h2>
+        </div>
+        <ul class="nav-menu">
+            <li><a href="#introduction" class="nav-link active"><i class="fas fa-home"></i> Introduction</a></li>
+            <li><a href="#getting-started" class="nav-link"><i class="fas fa-play-circle"></i> Getting Started</a></li>
+            <li><a href="#training-plans" class="nav-link"><i class="fas fa-calendar-alt"></i> Training Plans</a></li>
+            <li><a href="#nutrition" class="nav-link"><i class="fas fa-apple-alt"></i> Nutrition</a></li>
+            <li><a href="#gear" class="nav-link"><i class="fas fa-tshirt"></i> Essential Gear</a></li>
+            <li><a href="#injury-prevention" class="nav-link"><i class="fas fa-shield-alt"></i> Injury Prevention</a></li>
+            <li><a href="#race-day" class="nav-link"><i class="fas fa-flag-checkered"></i> Race Day Tips</a></li>
+            <li><a href="#recovery" class="nav-link"><i class="fas fa-spa"></i> Recovery</a></li>
+        </ul>
+    </nav>
 
-    <script>
-        // Create confetti effect
-        for (let i = 0; i < 50; i++) {
-            let confetti = document.createElement('div');
-            confetti.classList.add('confetti');
-            confetti.style.left = `${Math.random() * 100}vw`;
-            confetti.style.animationDelay = `${Math.random() * 2}s`;
-            document.body.appendChild(confetti);
-        }
-    </script>
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Introduction Section -->
+        <section id="introduction" class="content-section active">
+            <div class="section-header">
+                <h1>Marathon Training Basics</h1>
+                <p class="section-subtitle">Your comprehensive guide to conquering 26.2 miles</p>
+            </div>
+            
+            <div class="content-grid">
+                <div class="info-card">
+                    <div class="card-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <h3>Build Endurance</h3>
+                    <p>Develop the cardiovascular and muscular endurance needed to complete 26.2 miles through progressive training.</p>
+                </div>
+                
+                <div class="info-card">
+                    <div class="card-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Time Commitment</h3>
+                    <p>Typical training requires 16-20 weeks with 4-6 running days per week, building from 20-30 miles to 50-60 miles weekly.</p>
+                </div>
+                
+                <div class="info-card">
+                    <div class="card-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Progressive Approach</h3>
+                    <p>Gradual increase in mileage and intensity prevents injury while building the fitness needed for race day success.</p>
+                </div>
+            </div>
+
+            <div class="highlight-box">
+                <h3>Why Run a Marathon?</h3>
+                <p>Running a marathon is one of the most rewarding physical and mental challenges you can undertake. It teaches discipline, perseverance, and pushes you beyond your perceived limits. Whether you're aiming to finish your first marathon or set a personal record, proper training is the key to success.</p>
+            </div>
+        </section>
+
+        <!-- Additional sections will be added via JavaScript for better performance -->
+        <div id="dynamic-content"></div>
+    </main>
+
+    <script src="script.js"></script>
 </body>
 </html>
